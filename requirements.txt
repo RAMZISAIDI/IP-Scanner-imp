@@ -1,2 +1,7 @@
 flask>=2.3.0
 pysnmp>=7.1.0
+
+cd "C:\Users\sona32248\Desktop\Sonatrach_IT_Monitor_v20_virtual_printer_test_mode\project_v20"
+pip install pysnmp-7.5.0-py3-none-any.whl
+
+https://pypi.org/project/pysnmp/
