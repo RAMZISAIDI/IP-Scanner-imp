@@ -1,0 +1,2381 @@
+{
+  "auth": {
+    "enabled": true,
+    "username": "admin",
+    "password": "Sonatrach@2024"
+  },
+  "groups": [
+    {
+      "title": "PRINTERS & MFP",
+      "icon": "🖨",
+      "printers_meta": [
+        {
+          "ip": "10.180.100.5",
+          "name": "ELB SALLE CONTROL XP",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.180.100.5",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.180.100.7",
+          "name": "ELB Gestion Stock 02",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Mono XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.180.100.7",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.180.100.82",
+          "name": "ELB ADM",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox AltaLink C8035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.180.100.82",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.180.100.146",
+          "name": "ELB Chef de Champ",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox AltaLink C8035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.180.100.146",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.19.214",
+          "name": "REB ExpatCamp Manager 02",
+          "port": 9100,
+          "type": "tcp",
+          "model": "HP LaserJet 400 M401 PCL6 Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.19.214",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.1",
+          "name": "REB BDV1 MOG 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Kyocera TASKalfa 3554ci v4 KX (PCL6)",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.1",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.2",
+          "name": "REB BDV1 CMT 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.2",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.3",
+          "name": "REB Bloc ADM Tech Sec Eng",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.3",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.4",
+          "name": "REB Bloc ADM INFRA Sec Elc",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.4",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.5",
+          "name": "REB  INFRA Sec GC",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.5",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.7",
+          "name": "REB Bloc ADM RHU 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.7",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.8",
+          "name": "REB BDV1 MOG 02",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.8",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.9",
+          "name": "REB Bloc ADM CDD Tech",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark CS510 Series Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.9",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.10",
+          "name": "REB Bloc ADM Direction Regionale 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Kyocera TASKalfa 3554ci v4 KX (PCL6)",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.10",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.11",
+          "name": "REB Bloc ADM RHU Chef Div",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.11",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.12",
+          "name": "REB Bloc ADM Assistant Coordination Technique",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Color XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.12",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.13",
+          "name": "REB Bloc ADM Gestion Stock 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.13",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.14",
+          "name": "REB Bloc ADM Bureau Calcul",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.14",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.16",
+          "name": "REB Bloc ADM Juridique 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.16",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.19",
+          "name": "REB Bloc ADM PERS Chef Sce Gestion",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.19",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.20",
+          "name": "REB Bloc ADM IS 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox AltaLink C8035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.20",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.21",
+          "name": "REB Bloc ADM Chef DIV EXP 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.21",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.22",
+          "name": "REB Bloc ADM JUR 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.22",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.23",
+          "name": "REB Bloc ADM Chef Div EXP 02",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.23",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.33",
+          "name": "REB Bloc ADM CDS MNT Office",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Kyocera TASKalfa 3554ci v4 KX (PCL6)",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.33",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.35",
+          "name": "REB Bloc ADM Finance 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.35",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.36",
+          "name": "REB Bloc ADM CDS Electromecanique",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Canon iR2270/2870 Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.36",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.55",
+          "name": "REB BDV1 Bloc ADM COP",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.55",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.66",
+          "name": "REB BDV1 CHEF CMS",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.66",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.76",
+          "name": "REB Atelier INFRA Electromecanique",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Mono XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.76",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.88",
+          "name": "REB BaseDV PERS Centre de Formation",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Mono XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.88",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.99",
+          "name": "REB Bloc ADM Purchasing 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox AltaLink C8035 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.99",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.108",
+          "name": "REB Bloc ADM Gestion Amortissable",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark CX860 Series Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.108",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.113",
+          "name": "REB Bloc ADM Cadre Sup",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Color XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.113",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.136",
+          "name": "REB Atelier TECH 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.136",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.159",
+          "name": "REB BDV1 MOG RECEPTION",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Mono XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.159",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.189",
+          "name": "REB Bloc ADM Chef Sce Social",
+          "port": 9100,
+          "type": "tcp",
+          "model": "HP LaserJet 400 M401 PCL6 Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.189",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.199",
+          "name": "REB Bloc ADM Chef DIV FIN",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox AltaLink C8035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.199",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.200",
+          "name": "REB Bloc ADM Finance Tr‚sorerie",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox WorkCentre 3335 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.200",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.201",
+          "name": "REB Bloc ADM Finance 02",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.201",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.202",
+          "name": "REB Bloc Admin Chef Division AT",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.202",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.204",
+          "name": "REB Bloc ADM Centre Formation 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Kyocera TASKalfa 3554ci v4 KX (PCL6)",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.204",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.205",
+          "name": "REB Bloc ADM PERS PAIE",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Kyocera TASKalfa 3554ci v4 KX (PCL6)",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.205",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.206",
+          "name": "REB Bloc ADM Doc Control 03",
+          "port": 515,
+          "type": "tcp",
+          "model": "HP LaserJet 9040 PCL 6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.206",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.210",
+          "name": "REB BDV1 Medecin 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "HP LaserJet 400 M401 PCL6 Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.210",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.218",
+          "name": "REB Bloc ADM PERS Planning",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.218",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.225",
+          "name": "REB Tech Sec Insp",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.225",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.227",
+          "name": "REB BDV AT VMS 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Mono XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.227",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.229",
+          "name": "REB Bloc ADM Formation 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.229",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.235",
+          "name": "REB Bloc ADM Purchasing 02",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.235",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.35.239",
+          "name": "REB Bloc ADM RHU",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox WorkCentre 6505N PCL 6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.35.239",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.3",
+          "name": "REB PhaseA OPS 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox AltaLink C8035 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.3",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.5",
+          "name": "REB Phase A MNT ORD 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.5",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.8",
+          "name": "REB PhaseA MNT Chef Sce Elect",
+          "port": 515,
+          "type": "tcp",
+          "model": "Kyocera Classic Universaldriver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.8",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.10",
+          "name": "REB PhaseA OPS MNT Ord (Xerox)",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox WorkCentre 7400 Series Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.10",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.12",
+          "name": "REB PhaseA DEP Geologie 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.12",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.13",
+          "name": "REB PhaseA MNT Planning 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.13",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.15",
+          "name": "REB PhaseA Sec Transport 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Phaser 7800 Series Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.15",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.20",
+          "name": "REB Phase A MNT Chef DIV",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.20",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.40",
+          "name": "ELB Sce Methode",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.40",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.41",
+          "name": "REB PhaseA DEP Chef Div",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox B225 MFP V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.41",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.51",
+          "name": "REB MI Atelier VMS",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Phaser 7800 Series Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.51",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.86",
+          "name": "REB PhaseA AT Chef de Parc",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Mono XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.86",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.123",
+          "name": "REB PhaseA DSP 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.123",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.51.224",
+          "name": "REB PhaseA Exp Lab (Xerox)",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.51.224",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.1",
+          "name": "REB PhaseA DEP Mesures 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.1",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.6",
+          "name": "REB PhaseA HSE 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.6",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.7",
+          "name": "REB PhaseA AT Magasin Reception 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.7",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.8",
+          "name": "REB PhaseA Electrical 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.8",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.9",
+          "name": "REB PhaseA MNT Mecanique 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.9",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.10",
+          "name": "REB PhaseA MNT Instrumentation 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.10",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.12",
+          "name": "REB PhaseA DAT Inventaire 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.12",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.13",
+          "name": "REB PhaseA EXP CPF CTRL Room 01",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.13",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.14",
+          "name": "REB PhaseA AT Chef Sce Mat‚riels",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.14",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.15",
+          "name": "REB PhaseA DAT Inventaire 02",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.15",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.123",
+          "name": "REB PhaseB EXP TCF 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.123",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.200",
+          "name": "REB PhaseA AT Chef Sce Mat‚riels 02",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox WorkCentre 7845 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.200",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.204",
+          "name": "REB PHASE A EXP CMP",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Phaser 7800 Series Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.204",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.67.217",
+          "name": "REB PhaseA Atelier Electricit‚",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Xerox Global Print Driver PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.67.217",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.99.2",
+          "name": "MDR Bloc Adm Salle Reunion",
+          "port": 9100,
+          "type": "tcp",
+          "model": "Lexmark Mono XPS Class Driver",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.99.2",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.182.99.10",
+          "name": "REB MDR 01",
+          "port": 515,
+          "type": "tcp",
+          "model": "Xerox VersaLink B7030 V4 PCL6",
+          "serial": "",
+          "ports": [
+            80,
+            161,
+            443,
+            515,
+            631,
+            9100
+          ],
+          "web": "https://10.182.99.10",
+          "community": "public",
+          "monitor_mode": "",
+          "virtual": false,
+          "has_snmp": false,
+          "snmp_port": ""
+        },
+        {
+          "ip": "10.255.250.10",
+          "port": 9100,
+          "hostname": "virtual-printer",
+          "name": "Virtual HP LaserJet Test",
+          "model": "HP LaserJet Pro 400 M401dn (Virtual Test Mode)",
+          "serial": "VIRTUAL-HP-400-M401DN",
+          "sys_descr": "HP LaserJet Pro 400 M401dn (Virtual Test Mode)",
+          "status": "ONLINE",
+          "protocol": "RAW / JetDirect",
+          "open_ports": [
+            9100,
+            80,
+            161
+          ],
+          "ports": [
+            9100,
+            80,
+            161
+          ],
+          "open_port_labels": [
+            {
+              "port": 9100,
+              "label": "RAW / JetDirect"
+            },
+            {
+              "port": 80,
+              "label": "HTTP Web"
+            },
+            {
+              "port": 161,
+              "label": "SNMP"
+            }
+          ],
+          "suggested_port": 9100,
+          "suggested_label": "RAW / JetDirect",
+          "web": "http://10.255.250.10",
+          "brand": "hp",
+          "page_count": 12345,
+          "printer_status": 3,
+          "snmp_port": 161,
+          "snmp_ports_tried": [
+            161,
+            1161,
+            2161
+          ],
+          "snmp_reachable": true,
+          "has_snmp": true,
+          "community": "public",
+          "consumables": {
+            "black": 82,
+            "cyan": 64,
+            "magenta": 58,
+            "yellow": 71
+          },
+          "snmp": {
+            "enabled": true,
+            "community": "public",
+            "community_used": "public",
+            "communities_tried": [
+              "public",
+              "private",
+              "Public",
+              "admin"
+            ],
+            "reachable": true,
+            "sys_name": "Virtual HP LaserJet Test",
+            "sys_descr": "HP LaserJet Pro 400 M401dn (Virtual Test Mode)",
+            "serial": "VIRTUAL-HP-400-M401DN",
+            "page_count": 12345,
+            "printer_status": 3,
+            "consumables": {
+              "black": 82,
+              "cyan": 64,
+              "magenta": 58,
+              "yellow": 71
+            },
+            "brand": "hp",
+            "snmp_port": 161,
+            "snmp_ports_tried": [
+              161,
+              1161,
+              2161
+            ]
+          },
+          "virtual": true,
+          "type": "printer",
+          "monitor_mode": "ping"
+        }
+      ],
+      "checks": [
+        {
+          "type": "tcp",
+          "name": "ELB SALLE CONTROL XP",
+          "host": "10.180.100.5",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "ELB Gestion Stock 02",
+          "host": "10.180.100.7",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "ELB ADM",
+          "host": "10.180.100.82",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "ELB Chef de Champ",
+          "host": "10.180.100.146",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB ExpatCamp Manager 02",
+          "host": "10.182.19.214",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV1 MOG 01",
+          "host": "10.182.35.1",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV1 CMT 01",
+          "host": "10.182.35.2",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Tech Sec Eng",
+          "host": "10.182.35.3",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM INFRA Sec Elc",
+          "host": "10.182.35.4",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB  INFRA Sec GC",
+          "host": "10.182.35.5",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM RHU 01",
+          "host": "10.182.35.7",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV1 MOG 02",
+          "host": "10.182.35.8",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM CDD Tech",
+          "host": "10.182.35.9",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Direction Regionale 01",
+          "host": "10.182.35.10",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM RHU Chef Div",
+          "host": "10.182.35.11",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Assistant Coordination Technique",
+          "host": "10.182.35.12",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Gestion Stock 01",
+          "host": "10.182.35.13",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Bureau Calcul",
+          "host": "10.182.35.14",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Juridique 01",
+          "host": "10.182.35.16",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM PERS Chef Sce Gestion",
+          "host": "10.182.35.19",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM IS 01",
+          "host": "10.182.35.20",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Chef DIV EXP 01",
+          "host": "10.182.35.21",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM JUR 01",
+          "host": "10.182.35.22",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Chef Div EXP 02",
+          "host": "10.182.35.23",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM CDS MNT Office",
+          "host": "10.182.35.33",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Finance 01",
+          "host": "10.182.35.35",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM CDS Electromecanique",
+          "host": "10.182.35.36",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV1 Bloc ADM COP",
+          "host": "10.182.35.55",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV1 CHEF CMS",
+          "host": "10.182.35.66",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Atelier INFRA Electromecanique",
+          "host": "10.182.35.76",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB BaseDV PERS Centre de Formation",
+          "host": "10.182.35.88",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Purchasing 01",
+          "host": "10.182.35.99",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Gestion Amortissable",
+          "host": "10.182.35.108",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Cadre Sup",
+          "host": "10.182.35.113",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Atelier TECH 01",
+          "host": "10.182.35.136",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV1 MOG RECEPTION",
+          "host": "10.182.35.159",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Chef Sce Social",
+          "host": "10.182.35.189",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Chef DIV FIN",
+          "host": "10.182.35.199",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Finance Tr‚sorerie",
+          "host": "10.182.35.200",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Finance 02",
+          "host": "10.182.35.201",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc Admin Chef Division AT",
+          "host": "10.182.35.202",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Centre Formation 01",
+          "host": "10.182.35.204",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM PERS PAIE",
+          "host": "10.182.35.205",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Doc Control 03",
+          "host": "10.182.35.206",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV1 Medecin 01",
+          "host": "10.182.35.210",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM PERS Planning",
+          "host": "10.182.35.218",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Tech Sec Insp",
+          "host": "10.182.35.225",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB BDV AT VMS 01",
+          "host": "10.182.35.227",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Formation 01",
+          "host": "10.182.35.229",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM Purchasing 02",
+          "host": "10.182.35.235",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB Bloc ADM RHU",
+          "host": "10.182.35.239",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA OPS 01",
+          "host": "10.182.51.3",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Phase A MNT ORD 01",
+          "host": "10.182.51.5",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA MNT Chef Sce Elect",
+          "host": "10.182.51.8",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA OPS MNT Ord (Xerox)",
+          "host": "10.182.51.10",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA DEP Geologie 01",
+          "host": "10.182.51.12",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA MNT Planning 01",
+          "host": "10.182.51.13",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA Sec Transport 01",
+          "host": "10.182.51.15",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB Phase A MNT Chef DIV",
+          "host": "10.182.51.20",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "ELB Sce Methode",
+          "host": "10.182.51.40",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA DEP Chef Div",
+          "host": "10.182.51.41",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB MI Atelier VMS",
+          "host": "10.182.51.51",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA AT Chef de Parc",
+          "host": "10.182.51.86",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA DSP 01",
+          "host": "10.182.51.123",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA Exp Lab (Xerox)",
+          "host": "10.182.51.224",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA DEP Mesures 01",
+          "host": "10.182.67.1",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA HSE 01",
+          "host": "10.182.67.6",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA AT Magasin Reception 01",
+          "host": "10.182.67.7",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA Electrical 01",
+          "host": "10.182.67.8",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA MNT Mecanique 01",
+          "host": "10.182.67.9",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA MNT Instrumentation 01",
+          "host": "10.182.67.10",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA DAT Inventaire 01",
+          "host": "10.182.67.12",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA EXP CPF CTRL Room 01",
+          "host": "10.182.67.13",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA AT Chef Sce Mat‚riels",
+          "host": "10.182.67.14",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA DAT Inventaire 02",
+          "host": "10.182.67.15",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseB EXP TCF 01",
+          "host": "10.182.67.123",
+          "port": 515
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA AT Chef Sce Mat‚riels 02",
+          "host": "10.182.67.200",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PHASE A EXP CMP",
+          "host": "10.182.67.204",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB PhaseA Atelier Electricit‚",
+          "host": "10.182.67.217",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "MDR Bloc Adm Salle Reunion",
+          "host": "10.182.99.2",
+          "port": 9100
+        },
+        {
+          "type": "tcp",
+          "name": "REB MDR 01",
+          "host": "10.182.99.10",
+          "port": 515
+        },
+        {
+          "type": "ping",
+          "name": "Virtual HP LaserJet Test",
+          "host": "10.255.250.10",
+          "virtual": true
+        }
+      ]
+    }
+  ],
+  "refresh_seconds": 30
+}
